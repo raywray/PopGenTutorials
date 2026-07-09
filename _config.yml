@@ -3,6 +3,6 @@ description: Population genetics tutorials and workflows
 theme: just-the-docs
 
 url: "https://raywray.github.io"
-baseurl: "/popgen-tutorials"
+baseurl: "/PopGenTutorials"
 
 search_enabled: true
