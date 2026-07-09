@@ -1,3 +1,10 @@
+---
+title: Physalia Course 2026
+parent: Tutorials
+nav_order: 1
+permalink: /tutorials/Physalia_Course_2026/
+---
+
 # Physalia Course
 
 # Day 1

@@ -1,0 +1,8 @@
+title: Popgen Tutorials
+description: Population genetics tutorials and workflows
+theme: just-the-docs
+
+url: "https://raywray.github.io"
+baseurl: "/popgen-tutorials"
+
+search_enabled: true
